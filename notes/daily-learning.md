@@ -1,3 +1,10 @@
+## 2026-12-02
+
+- **Topic:** File Upload
+- **Note:** Test extension case/polyglot: .phtml, .php5, .phar and double-extension bypass filters cheaply
+
+---
+
 ## 2026-11-30
 
 - **Topic:** Headers
