@@ -1,3 +1,10 @@
+## 2026-12-04
+
+- **Topic:** DNS
+- **Note:** Check for subdomain takeovers via canonical-name records pointing at expired cloud services
+
+---
+
 ## 2026-12-03
 
 - **Topic:** WebDAV
