@@ -1,3 +1,10 @@
+## 2026-12-07
+
+- **Topic:** SSRF
+- **Note:** Test URL params with localhost/169.254.169.254; many firewalls only block public IPs
+
+---
+
 ## 2026-12-06
 
 - **Topic:** Password Reset
