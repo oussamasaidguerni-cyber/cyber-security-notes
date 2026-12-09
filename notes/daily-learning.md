@@ -1,3 +1,10 @@
+## 2026-12-09
+
+- **Topic:** Logging
+- **Note:** Mass-assignment via JSON body: send {'role':'admin'} or {'isAdmin':true} and watch dev frameworks accept it
+
+---
+
 ## 2026-12-08
 
 - **Topic:** Open Redirect
