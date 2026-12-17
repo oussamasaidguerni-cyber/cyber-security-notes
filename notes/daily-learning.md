@@ -1,3 +1,10 @@
+## 2026-12-17
+
+- **Topic:** Networking
+- **Note:** For a quick service overview, 'nmap -sV -sC -p-' on small ranges beats running separate tools
+
+---
+
 ## 2026-12-16
 
 - **Topic:** Fuzzing
