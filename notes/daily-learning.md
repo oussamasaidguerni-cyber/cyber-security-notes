@@ -1,3 +1,10 @@
+## 2026-12-18
+
+- **Topic:** Deserialization
+- **Note:** Check which libraries/plugins the app uses - known gadget chains beat fuzzing blindness
+
+---
+
 ## 2026-12-17
 
 - **Topic:** Networking
