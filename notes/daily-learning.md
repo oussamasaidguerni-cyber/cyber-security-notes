@@ -1,3 +1,10 @@
+## 2026-12-23
+
+- **Topic:** WebDAV
+- **Note:** If OPTIONS reveals PUT/DELETE, check if .txt.php or trailing-dot files bypass the parser
+
+---
+
 ## 2026-12-22
 
 - **Topic:** File Upload
