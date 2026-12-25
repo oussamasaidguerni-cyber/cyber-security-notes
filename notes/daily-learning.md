@@ -1,3 +1,10 @@
+## 2026-12-25
+
+- **Topic:** JS Analysis
+- **Note:** Grep every JS bundle for /api/, apiKey, secret, token - developers leave endpoints in client code
+
+---
+
 ## 2026-12-24
 
 - **Topic:** DNS
