@@ -1,3 +1,10 @@
+## 2026-12-30
+
+- **Topic:** Recon
+- **Note:** crt.sh JSON API gives historical subdomains for free. Pipe through jq and sort -u to find takeover targets
+
+---
+
 ## 2026-12-29
 
 - **Topic:** Logging
