@@ -1,3 +1,10 @@
+## 2027-01-02
+
+- **Topic:** Burp Suite
+- **Note:** Use Match/Replace rules in Burp to auto-append headers (e.g. X-Forwarded-For) to every request
+
+---
+
 ## 2027-01-01
 
 - **Topic:** XSS
